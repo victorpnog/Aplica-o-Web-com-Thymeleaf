@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor - Portfólio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" th:href="@{/style_index.css}">
+    <link rel="icon" type="image/png" th:href="@{/assets/foto_perfil.jpeg}">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="#" class="logo">Victor P. Nogueira</a>
+
+        <div class="menu-links">
+            <a href="#sobre-mim">Sobre mim</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <section id="sobre-mim">
+        <div class="sobre-container">
+            <div class="sobre-texto">
+                <h2>Sobre Mim</h2>
+
+                <p>
+                    Me chamo Victor Pimentel Nogueira, tenho <span id="idade"></span> anos, moro em Suzano e
+                    trabalho na empresa Elasfil.
+                </p>
+
+                <p>
+                    Profissional de Tecnologia da Informação com experiência em gestão de TI, suporte técnico e
+                    análise de dados.
+                </p>
+
+                <p>
+                    Atualmente atuo como Administrador de TI e Supervisor de Expedição, unindo visão operacional e
+                    estratégica para gerar resultados.
+                </p>
+
+                <p>
+                    Desenvolvo dashboards em Power BI e DevExpress conectados ao SQL e conduzo projetos com foco em
+                    melhoria contínua.
+                </p>
+
+                <p>
+                    Principais Tecnologias:<br>
+                    SQL • Power BI • DevExpress • HTML • <br>Excel • Java • Python • C#
+                </p>
+            </div>
+
+            <div class="sobre-foto">
+                <img th:src="@{/assets/foto_perfil.jpeg}" alt="Victor Pimentel">
+            </div>
+
+        </div>
+    </section>
+
+    <section id="projetos">
+        <h2>Projetos em Destaque</h2>
+
+        <div class="grelha-projetos">
+
+            <div class="cartao-projeto">
+                <a th:href="@{/construcao}">
+                    <img th:src="@{/assets/projeto_bi.png}" alt="Tela do App de Registos integrado ao Power BI">
+                </a>
+                <h3>Aplicação de Registos com Integração Analítica</h3>
+                <p>Solução mobile para recolha estruturada de dados,
+                    integrado a Power BI para geração automática de relatórios
+                    e apoio à tomada de decisão.</p>
+            </div>
+
+            <div class="cartao-projeto">
+                <a href="https://github.com/victorpnog/Phyton1-Senai-25">
+                    <img th:src="@{/assets/ativ_python.png}" alt="Atividade feitas em Python">
+                </a>
+                <h3>Automatizações em Python</h3>
+                <p>Conjunto de 36 projetos desenvolvidos no SENAI,
+                    focados em automação de tarefas, tratamento de dados e melhoria de eficiência operacional.
+                </p>
+            </div>
+
+            <div class="cartao-projeto">
+                <a th:href="@{/construcao}">
+                    <img th:src="@{/assets/gestao_condominio.jpeg}" alt="Sistema de Gestão de Condomínio">
+                </a>
+                <h3>Sistema de Gestão de Condomínio <br>(HTML + PHP + SQL)</h3>
+                <p>Plataforma web em desenvolvimento para centralizar a administração condominial,
+                    incluindo controle de eventos, reservas de áreas comuns, comunicados,
+                    registro de ocorrências e gestão administrativa.</p>
+            </div>
+
+            <div class="cartao-projeto">
+                <a th:href="@{/construcao}">
+                    <img th:src="@{/assets/dashboard_erp.png}" alt="Dashboard atrelado ao ERP">
+                </a>
+                <h3>Dashboard Analítico no ERP (DevExpress + SQL)</h3>
+                <p>Criação de painel analítico integrado ao ERP,
+                    utilizando consultas SQL para extração de dados e
+                    monitoramento de performance operacional em tempo real.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Vamos Conversar?</h2>
+        <p>Estou disponível para conversarmos sobre gestão, processos e novos projetos.</p>
+
+        <div class="botoes-contato">
+            <a href="https://wa.me/5511960601734" target="_blank" class="btn btn-primario">WhatsApp</a>
+            <a href="mailto:victorpnogueira2001@gmail.com" class="btn btn-secundario">Enviar E-mail</a>
+            <a href="https://github.com/victorpnog" target="_blank" class="btn btn-primario">GitHub</a>
+            <a href="https://www.linkedin.com/in/victorpnog/" target="_blank"
+               class="btn btn-secundario">LinkedIn</a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Victor Pimentel Nogueira. Todos os direitos reservados.</p>
+</footer>
+
+<script th:src="@{/script.js}"></script>
+</body>
+
+</html>

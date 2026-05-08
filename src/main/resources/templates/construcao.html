@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Site em Construção</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" th:href="@{/style_construcao.css}">
+
+    <link rel="icon" type="image/png" th:href="@{/assets/foto_perfil.jpeg}">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="loader"></div>
+
+    <h1>Site em Construção</h1>
+
+    <p>
+        Estou preparando uma nova experiência digital!<br>
+        Em breve o site estará disponível.
+    </p>
+
+    <a th:href="@{/static}" class="button">Voltar para o início</a>
+
+    <div class="footer">
+        &copy; 2026 Victor Pimentel Nogueira. Todos os direitos reservados.
+    </div>
+</div>
+
+</body>
+</html>
